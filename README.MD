@@ -1,5 +1,7 @@
 # Android -- Bluetooth audio receiver Magisk module
 
+** edit: I apparently have 2 repos going https://github.com/honeybugserial/android-tablet-headunit-a2dp-sink
+
 The `bt_a2dp_sink_v2.6.zip` Magisk module turns the tablet into a Bluetooth receiver: the phone streams music to it, and media apps on the tablet get the track info, controls and album art.
 
 ## Files
