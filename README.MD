@@ -107,3 +107,5 @@ If root isn't working, this removes all Magisk modules:
 adb wait-for-device shell magisk --remove-modules
 ```
 
+[![Hits](https://hits.sh/github.com/honeybugserial/Magisk-Module-for-Bluetooth-Reciever-AVRCP.svg)](https://hits.sh/github.com/honeybugserial/Magisk-Module-for-Bluetooth-Reciever-AVRCP/)
+
